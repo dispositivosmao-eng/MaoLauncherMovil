@@ -1,6 +1,6 @@
 {
-  "versionCode": 1037,
-  "versionName": "1.37",
-  "notes": "Corrección final: la alarma ajusta el tamaño del texto midiendo el espacio real para que no se corte, se eliminan fondos, sombras y elevation de cada icono del dock, y Plus vuelve a la pantalla de inicio si no hay ningún icono recuperado.",
-  "apk": "https://github.com/dispositivosmao-eng/MaoLauncherMovil/releases/download/v1.37/Mao-Launcher-Movil-v1.37-firma-v2.apk"
+  "versionCode": 1036,
+  "versionName": "1.36",
+  "notes": "Corrige el diseño en dispositivo real: la alarma ya no se corta, el icono de Plus vuelve a la cuadrícula, el dock se amplía y da aire a los iconos, se eliminan las cajas grises individuales y los iconos van limpios sobre el cristal.",
+  "apk": "https://github.com/dispositivosmao-eng/MaoLauncherMovil/releases/download/v1.36/Mao-Launcher-Movil-v1.36-firma-v2.apk"
 }
