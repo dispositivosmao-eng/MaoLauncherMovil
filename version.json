@@ -1,6 +1,6 @@
 {
-  "versionCode": 1033,
-  "versionName": "1.33",
-  "notes": "Rediseño visual completo: fondo Grafito reforzado, tarjetas y dock con cristal translúcido sobre el fondo, iconos de apps convertidos en squircles brillantes a color sin caja exterior, tipografía ligera y sin contador de Navidad. Mantiene Azul/Grafito, copia de ajustes y actualización automática.",
-  "apk": "https://github.com/dispositivosmao-eng/MaoLauncherMovil/releases/download/v1.33/Mao-Launcher-Movil-v1.33-firma-v2.apk"
+  "versionCode": 1034,
+  "versionName": "1.34",
+  "notes": "Ajusta el diseño a la muestra Grafito: tarjetas de clima y alarma con contenido, tamaño y proporciones de la muestra, iconos a borde completo sin fondo detrás, botón de todas las apps a la derecha, Herramientas integrado en la cuadrícula, dock de cristal con medidas de la muestra y sin contador de Navidad.",
+  "apk": "https://github.com/dispositivosmao-eng/MaoLauncherMovil/releases/download/v1.34/Mao-Launcher-Movil-v1.34-firma-v2.apk"
 }
