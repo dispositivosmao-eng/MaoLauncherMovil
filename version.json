@@ -1,6 +1,6 @@
 {
-  "versionCode": 1035,
-  "versionName": "1.35",
-  "notes": "Corrección de estabilidad y layout: vuelve el comportamiento seguro de la 1.33 para dock, nubecita y posiciones, elimina los cambios que podían bloquear la UI, mantiene iconos a borde completo, todas las apps a la derecha, cristal, textos de alarma ajustados y sin contador de Navidad.",
-  "apk": "https://github.com/dispositivosmao-eng/MaoLauncherMovil/releases/download/v1.35/Mao-Launcher-Movil-v1.35-firma-v2.apk"
+  "versionCode": 1036,
+  "versionName": "1.36",
+  "notes": "Corrige el diseño en dispositivo real: la alarma ya no se corta, el icono de Plus vuelve a la cuadrícula, el dock se amplía y da aire a los iconos, se eliminan las cajas grises individuales y los iconos van limpios sobre el cristal.",
+  "apk": "https://github.com/dispositivosmao-eng/MaoLauncherMovil/releases/download/v1.36/Mao-Launcher-Movil-v1.36-firma-v2.apk"
 }
