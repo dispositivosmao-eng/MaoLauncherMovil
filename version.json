@@ -1,6 +1,6 @@
 {
-  "versionCode": 1031,
-  "versionName": "1.31",
-  "notes": "Corrección del diseño nuevo: tildes y textos bien, tarjetas con efecto cristal más visible, iconos de inicio en tarjetas de color, nubecita de Herramientas con icono propio y sin el contador de Navidad. Mantiene fondos Azul y Grafito, copia de seguridad de ajustes y actualización automática.",
-  "apk": "https://github.com/dispositivosmao-eng/MaoLauncherMovil/releases/download/v1.31/Mao-Launcher-Movil-v1.31-firma-v2.apk"
+  "versionCode": 1032,
+  "versionName": "1.32",
+  "notes": "Corrección visual: quita por completo el contador de Navidad, deja los iconos del inicio directamente sobre el fondo sin cajas ni márgenes, y aclara el cristal de las tarjetas. Mantiene tildes corregidas, nubecita con icono, fondos Azul y Grafito, copia de ajustes y actualización automática.",
+  "apk": "https://github.com/dispositivosmao-eng/MaoLauncherMovil/releases/download/v1.32/Mao-Launcher-Movil-v1.32-firma-v2.apk"
 }
