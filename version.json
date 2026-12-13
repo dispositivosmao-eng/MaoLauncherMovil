@@ -1,0 +1,6 @@
+{
+  "versionCode": 1030,
+  "versionName": "1.30",
+  "notes": "Diseño nuevo para móvil: fondos Azul y Grafito, tarjetas y dock translúcidos, iconos a color, Herramientas en inicio, clima y próxima alarma. Incluye copia y restauración de ajustes. Importante: por el cambio de firma, hay que desinstalar la versión anterior antes de instalar esta; los ajustes se restablecen solo esta vez.",
+  "apk": "https://github.com/dispositivosmao-eng/MaoLauncherMovil/releases/download/v1.30/Mao-Launcher-Movil-v1.30-firma-v2.apk"
+}
